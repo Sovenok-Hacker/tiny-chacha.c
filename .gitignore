@@ -1,2 +1,3 @@
 tests/test_block_function
 tests/test_chacha20_cipher
+tests/test_chacha20_throughput
